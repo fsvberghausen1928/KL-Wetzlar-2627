@@ -1,0 +1,12 @@
+{
+  "code": 200,
+  "msg": "OK",
+  "data": {
+    "team_id": "01HC6MV760000000VV0AG80NVU1T6GD1",
+    "season": "2627",
+    "kind": "squad",
+    "columns": [],
+    "count": 0,
+    "players": []
+  }
+}

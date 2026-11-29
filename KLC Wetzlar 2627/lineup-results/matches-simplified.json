@@ -1,0 +1,2642 @@
+﻿[
+    {
+        "id":  "0318UEBIJC000000VS5489BUVV628VP4",
+        "date":  "2026-08-01",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  "0318UEBILG000000VS5489BUVV628VP4",
+        "date":  "2026-08-02",
+        "status":  "finished",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  "0318UEBING000000VS5489BUVV628VP4",
+        "date":  "2026-08-02",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  "0318UEBIPG000000VS5489BUVV628VP4",
+        "date":  "2026-08-02",
+        "status":  "finished",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBIV8000000VS5489BUVV628VP4",
+        "date":  "2026-08-02",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  "0318UEBIHG000000VS5489BUVV628VP4",
+        "date":  "2026-08-02",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  "0318UEBIRK000000VS5489BUVV628VP4",
+        "date":  "2026-08-02",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-08-02",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBI84000000VS5489BUVV628VP4",
+        "date":  "2026-08-08",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBI9S000000VS5489BUVV628VP4",
+        "date":  "2026-08-08",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBI4G000000VS5489BUVV628VP4",
+        "date":  "2026-08-09",
+        "status":  "finished",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  "0318UEBI2O000000VS5489BUVV628VP4",
+        "date":  "2026-08-09",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  "0318UEBI6C000000VS5489BUVV628VP4",
+        "date":  "2026-08-09",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBIBK000000VS5489BUVV628VP4",
+        "date":  "2026-08-09",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  "0318UEBIDG000000VS5489BUVV628VP4",
+        "date":  "2026-08-09",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-08-09",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBHPK000000VS5489BUVV628VP4",
+        "date":  "2026-08-14",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  "0318UEBI0O000000VS5489BUVV628VP4",
+        "date":  "2026-08-15",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  "0318UEBHV0000000VS5489BUVV628VP4",
+        "date":  "2026-08-15",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  "0318UEBHM0000000VS5489BUVV628VP4",
+        "date":  "2026-08-16",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  "0318UEBHNO000000VS5489BUVV628VP4",
+        "date":  "2026-08-16",
+        "status":  "finished",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBHRG000000VS5489BUVV628VP4",
+        "date":  "2026-08-16",
+        "status":  "finished",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBHT8000000VS5489BUVV628VP4",
+        "date":  "2026-08-16",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-08-16",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBH5O000000VS5489BUVV628VP4",
+        "date":  "2026-08-21",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBH9C000000VS5489BUVV628VP4",
+        "date":  "2026-08-22",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBHD0000000VS5489BUVV628VP4",
+        "date":  "2026-08-22",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  "0318UEBHIC000000VS5489BUVV628VP4",
+        "date":  "2026-08-23",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  "0318UEBH7G000000VS5489BUVV628VP4",
+        "date":  "2026-08-23",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBHEO000000VS5489BUVV628VP4",
+        "date":  "2026-08-23",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBHB0000000VS5489BUVV628VP4",
+        "date":  "2026-08-23",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-08-23",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBH1S000000VS5489BUVV628VP4",
+        "date":  "2026-08-27",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  "0318UEBH00000000VS5489BUVV628VP4",
+        "date":  "2026-08-30",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  "0318UEBGR4000000VS5489BUVV628VP4",
+        "date":  "2026-08-30",
+        "status":  "finished",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBGSS000000VS5489BUVV628VP4",
+        "date":  "2026-08-30",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  "0318UEBH3G000000VS5489BUVV628VP4",
+        "date":  "2026-08-30",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBGNS000000VS5489BUVV628VP4",
+        "date":  "2026-08-30",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  "0318UEBGPK000000VS5489BUVV628VP4",
+        "date":  "2026-08-30",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-08-30",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBGCK000000VS5489BUVV628VP4",
+        "date":  "2026-09-05",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  "0318UEBGLS000000VS5489BUVV628VP4",
+        "date":  "2026-09-06",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBGB0000000VS5489BUVV628VP4",
+        "date":  "2026-09-06",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBGFK000000VS5489BUVV628VP4",
+        "date":  "2026-09-06",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  "0318UEBGE4000000VS5489BUVV628VP4",
+        "date":  "2026-09-06",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  "0318UEBGH4000000VS5489BUVV628VP4",
+        "date":  "2026-09-06",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBGIS000000VS5489BUVV628VP4",
+        "date":  "2026-09-06",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-09-06",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBG38000000VS5489BUVV628VP4",
+        "date":  "2026-09-09",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  "0318UEBG68000000VS5489BUVV628VP4",
+        "date":  "2026-09-13",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBG80000000VS5489BUVV628VP4",
+        "date":  "2026-09-13",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  "0318UEBG0C000000VS5489BUVV628VP4",
+        "date":  "2026-09-13",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  "0318UEBG9G000000VS5489BUVV628VP4",
+        "date":  "2026-09-13",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBFV0000000VS5489BUVV628VP4",
+        "date":  "2026-09-13",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  "0318UEBG4O000000VS5489BUVV628VP4",
+        "date":  "2026-09-13",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-09-13",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBFTK000000VS5489BUVV628VP4",
+        "date":  "2026-09-20",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  "0318UEBFL0000000VS5489BUVV628VP4",
+        "date":  "2026-09-20",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  "0318UEBFPC000000VS5489BUVV628VP4",
+        "date":  "2026-09-20",
+        "status":  "finished",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBFO0000000VS5489BUVV628VP4",
+        "date":  "2026-09-20",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBFMG000000VS5489BUVV628VP4",
+        "date":  "2026-09-20",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  "0318UEBFQO000000VS5489BUVV628VP4",
+        "date":  "2026-09-20",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-09-20",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBF94000000VS5489BUVV628VP4",
+        "date":  "2026-09-25",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBFD4000000VS5489BUVV628VP4",
+        "date":  "2026-09-25",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBFAC000000VS5489BUVV628VP4",
+        "date":  "2026-09-27",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  "0318UEBFH0000000VS5489BUVV628VP4",
+        "date":  "2026-09-27",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-09-27",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBFFK000000VS5489BUVV628VP4",
+        "date":  "2026-09-30",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBFEC000000VS5489BUVV628VP4",
+        "date":  "2026-10-01",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  "0318UEBF3O000000VS5489BUVV628VP4",
+        "date":  "2026-10-01",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  "0318UEBF7O000000VS5489BUVV628VP4",
+        "date":  "2026-10-04",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  "0318UEBF2G000000VS5489BUVV628VP4",
+        "date":  "2026-10-04",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBEUO000000VS5489BUVV628VP4",
+        "date":  "2026-10-04",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBF18000000VS5489BUVV628VP4",
+        "date":  "2026-10-04",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBF54000000VS5489BUVV628VP4",
+        "date":  "2026-10-04",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-10-04",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBF00000000VS5489BUVV628VP4",
+        "date":  "2026-10-06",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  "0318UEBFJK000000VS5489BUVV628VP4",
+        "date":  "2026-10-08",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  "0318UEBEJS000000VS5489BUVV628VP4",
+        "date":  "2026-10-09",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBEL4000000VS5489BUVV628VP4",
+        "date":  "2026-10-11",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBEO4000000VS5489BUVV628VP4",
+        "date":  "2026-10-11",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBES4000000VS5489BUVV628VP4",
+        "date":  "2026-10-11",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  "0318UEBETG000000VS5489BUVV628VP4",
+        "date":  "2026-10-11",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  "0318UEBEMK000000VS5489BUVV628VP4",
+        "date":  "2026-10-11",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  "0318UEBEPG000000VS5489BUVV628VP4",
+        "date":  "2026-10-11",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-10-11",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBEEG000000VS5489BUVV628VP4",
+        "date":  "2026-10-15",
+        "status":  "finished",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  "0318UEBEAK000000VS5489BUVV628VP4",
+        "date":  "2026-10-18",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBED8000000VS5489BUVV628VP4",
+        "date":  "2026-10-18",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  "0318UEBEIK000000VS5489BUVV628VP4",
+        "date":  "2026-10-18",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  "0318UEBE98000000VS5489BUVV628VP4",
+        "date":  "2026-10-18",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBEC0000000VS5489BUVV628VP4",
+        "date":  "2026-10-18",
+        "status":  "finished",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBEFO000000VS5489BUVV628VP4",
+        "date":  "2026-10-18",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-10-18",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBFBO000000VS5489BUVV628VP4",
+        "date":  "2026-10-22",
+        "status":  "finished",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  "0318UEBDUK000000VS5489BUVV628VP4",
+        "date":  "2026-10-22",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBE68000000VS5489BUVV628VP4",
+        "date":  "2026-10-25",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBDVS000000VS5489BUVV628VP4",
+        "date":  "2026-10-25",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBE4O000000VS5489BUVV628VP4",
+        "date":  "2026-10-25",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  "0318UEBE7O000000VS5489BUVV628VP4",
+        "date":  "2026-10-25",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBE10000000VS5489BUVV628VP4",
+        "date":  "2026-10-25",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  "0318UEBE3C000000VS5489BUVV628VP4",
+        "date":  "2026-10-25",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-10-25",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBDTG000000VS5489BUVV628VP4",
+        "date":  "2026-11-01",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  "0318UEBDLG000000VS5489BUVV628VP4",
+        "date":  "2026-11-01",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  "0318UEBDMS000000VS5489BUVV628VP4",
+        "date":  "2026-11-01",
+        "status":  "finished",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  "0318UEBDO0000000VS5489BUVV628VP4",
+        "date":  "2026-11-01",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  "0318UEBDP4000000VS5489BUVV628VP4",
+        "date":  "2026-11-01",
+        "status":  "finished",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  "0318UEBDJS000000VS5489BUVV628VP4",
+        "date":  "2026-11-01",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBDQ8000000VS5489BUVV628VP4",
+        "date":  "2026-11-01",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-11-01",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBDD0000000VS5489BUVV628VP4",
+        "date":  "2026-11-07",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  "0318UEBDGG000000VS5489BUVV628VP4",
+        "date":  "2026-11-07",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBDAG000000VS5489BUVV628VP4",
+        "date":  "2026-11-08",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  "0318UEBDE8000000VS5489BUVV628VP4",
+        "date":  "2026-11-08",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  "0318UEBDHO000000VS5489BUVV628VP4",
+        "date":  "2026-11-08",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBDIO000000VS5489BUVV628VP4",
+        "date":  "2026-11-08",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBDF8000000VS5489BUVV628VP4",
+        "date":  "2026-11-08",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-11-08",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBQGC000000VS5489BUVV628VP4",
+        "date":  "2026-11-14",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  "0318UEBQJ4000000VS5489BUVV628VP4",
+        "date":  "2026-11-14",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  "0318UEBQ38000000VS5489BUVV628VP4",
+        "date":  "2026-11-15",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBQ8K000000VS5489BUVV628VP4",
+        "date":  "2026-11-15",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBQB4000000VS5489BUVV628VP4",
+        "date":  "2026-11-15",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  "0318UEBQ60000000VS5489BUVV628VP4",
+        "date":  "2026-11-15",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBQDO000000VS5489BUVV628VP4",
+        "date":  "2026-11-15",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-11-15",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBQQS000000VS5489BUVV628VP4",
+        "date":  "2026-11-21",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBQO8000000VS5489BUVV628VP4",
+        "date":  "2026-11-22",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  "0318UEBR3S000000VS5489BUVV628VP4",
+        "date":  "2026-11-22",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  "0318UEBQLK000000VS5489BUVV628VP4",
+        "date":  "2026-11-22",
+        "status":  "finished",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBR6O000000VS5489BUVV628VP4",
+        "date":  "2026-11-22",
+        "status":  "finished",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-11-22",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBRES000000VS5489BUVV628VP4",
+        "date":  "2026-11-27",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBRKC000000VS5489BUVV628VP4",
+        "date":  "2026-11-28",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBRC8000000VS5489BUVV628VP4",
+        "date":  "2026-11-29",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBRQ0000000VS5489BUVV628VP4",
+        "date":  "2026-11-29",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  "0318UEBRVG000000VS5489BUVV628VP4",
+        "date":  "2026-11-29",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  "0318UEBRN4000000VS5489BUVV628VP4",
+        "date":  "2026-11-29",
+        "status":  "no_show",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  "0318UEBRHK000000VS5489BUVV628VP4",
+        "date":  "2026-11-29",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2026-11-29",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBR18000000VS5489BUVV628VP4",
+        "date":  "2026-12-01",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  "0318UEBQTO000000VS5489BUVV628VP4",
+        "date":  "2026-12-02",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  "0318UEBPC4000000VS5489BUVV628VP4",
+        "date":  "2027-02-28",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBPEO000000VS5489BUVV628VP4",
+        "date":  "2027-02-28",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  "0318UEBPH8000000VS5489BUVV628VP4",
+        "date":  "2027-02-28",
+        "status":  "no_show",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBPJO000000VS5489BUVV628VP4",
+        "date":  "2027-02-28",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  "0318UEBPMG000000VS5489BUVV628VP4",
+        "date":  "2027-02-28",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  "0318UEBPU8000000VS5489BUVV628VP4",
+        "date":  "2027-02-28",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  "0318UEBPP4000000VS5489BUVV628VP4",
+        "date":  "2027-02-28",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2027-02-28",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBOVG000000VS5489BUVV628VP4",
+        "date":  "2027-03-07",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBOQ4000000VS5489BUVV628VP4",
+        "date":  "2027-03-07",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBOSO000000VS5489BUVV628VP4",
+        "date":  "2027-03-07",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBP74000000VS5489BUVV628VP4",
+        "date":  "2027-03-07",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  "0318UEBONK000000VS5489BUVV628VP4",
+        "date":  "2027-03-07",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBP4G000000VS5489BUVV628VP4",
+        "date":  "2027-03-07",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  "0318UEBP9K000000VS5489BUVV628VP4",
+        "date":  "2027-03-07",
+        "status":  "no_show",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2027-03-07",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBO5K000000VS5489BUVV628VP4",
+        "date":  "2027-03-13",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  "0318UEBOAO000000VS5489BUVV628VP4",
+        "date":  "2027-03-14",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  "0318UEBO34000000VS5489BUVV628VP4",
+        "date":  "2027-03-14",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBO88000000VS5489BUVV628VP4",
+        "date":  "2027-03-14",
+        "status":  "no_show",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBOFS000000VS5489BUVV628VP4",
+        "date":  "2027-03-14",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  "0318UEBOL0000000VS5489BUVV628VP4",
+        "date":  "2027-03-14",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  "0318UEBOD8000000VS5489BUVV628VP4",
+        "date":  "2027-03-14",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2027-03-14",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBNI4000000VS5489BUVV628VP4",
+        "date":  "2027-03-21",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBNU8000000VS5489BUVV628VP4",
+        "date":  "2027-03-21",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  "0318UEBNFO000000VS5489BUVV628VP4",
+        "date":  "2027-03-21",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBNPC000000VS5489BUVV628VP4",
+        "date":  "2027-03-21",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  "0318UEBO0O000000VS5489BUVV628VP4",
+        "date":  "2027-03-21",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  "0318UEBNMS000000VS5489BUVV628VP4",
+        "date":  "2027-03-21",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBNRS000000VS5489BUVV628VP4",
+        "date":  "2027-03-21",
+        "status":  "no_show",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2027-03-21",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBMUS000000VS5489BUVV628VP4",
+        "date":  "2027-04-04",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  "0318UEBMSK000000VS5489BUVV628VP4",
+        "date":  "2027-04-04",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBN68000000VS5489BUVV628VP4",
+        "date":  "2027-04-04",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  "0318UEBN8K000000VS5489BUVV628VP4",
+        "date":  "2027-04-04",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  "0318UEBNDC000000VS5489BUVV628VP4",
+        "date":  "2027-04-04",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  "0318UEBN18000000VS5489BUVV628VP4",
+        "date":  "2027-04-04",
+        "status":  "no_show",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBN3O000000VS5489BUVV628VP4",
+        "date":  "2027-04-04",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2027-04-04",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBMNO000000VS5489BUVV628VP4",
+        "date":  "2027-04-11",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  "0318UEBMJ0000000VS5489BUVV628VP4",
+        "date":  "2027-04-11",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  "0318UEBMAC000000VS5489BUVV628VP4",
+        "date":  "2027-04-11",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBMEK000000VS5489BUVV628VP4",
+        "date":  "2027-04-11",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBMLC000000VS5489BUVV628VP4",
+        "date":  "2027-04-11",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  "0318UEBMCG000000VS5489BUVV628VP4",
+        "date":  "2027-04-11",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBMGO000000VS5489BUVV628VP4",
+        "date":  "2027-04-11",
+        "status":  "no_show",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2027-04-11",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBM84000000VS5489BUVV628VP4",
+        "date":  "2027-04-18",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  "0318UEBLOK000000VS5489BUVV628VP4",
+        "date":  "2027-04-18",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  "0318UEBLQO000000VS5489BUVV628VP4",
+        "date":  "2027-04-18",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  "0318UEBLV8000000VS5489BUVV628VP4",
+        "date":  "2027-04-18",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBM1G000000VS5489BUVV628VP4",
+        "date":  "2027-04-18",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBM3K000000VS5489BUVV628VP4",
+        "date":  "2027-04-18",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  "0318UEBLSS000000VS5489BUVV628VP4",
+        "date":  "2027-04-18",
+        "status":  "no_show",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2027-04-18",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBLFS000000VS5489BUVV628VP4",
+        "date":  "2027-04-25",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  "0318UEBL6O000000VS5489BUVV628VP4",
+        "date":  "2027-04-25",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBL8O000000VS5489BUVV628VP4",
+        "date":  "2027-04-25",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBLB0000000VS5489BUVV628VP4",
+        "date":  "2027-04-25",
+        "status":  "no_show",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBLD4000000VS5489BUVV628VP4",
+        "date":  "2027-04-25",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  "0318UEBLMC000000VS5489BUVV628VP4",
+        "date":  "2027-04-25",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  "0318UEBLK8000000VS5489BUVV628VP4",
+        "date":  "2027-04-25",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2027-04-25",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBL04000000VS5489BUVV628VP4",
+        "date":  "2027-05-02",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  "0318UEBKPO000000VS5489BUVV628VP4",
+        "date":  "2027-05-02",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBKRO000000VS5489BUVV628VP4",
+        "date":  "2027-05-02",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBKU4000000VS5489BUVV628VP4",
+        "date":  "2027-05-02",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  "0318UEBL4K000000VS5489BUVV628VP4",
+        "date":  "2027-05-02",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  "0318UEBKLG000000VS5489BUVV628VP4",
+        "date":  "2027-05-02",
+        "status":  "no_show",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBKNO000000VS5489BUVV628VP4",
+        "date":  "2027-05-02",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2027-05-02",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBK8S000000VS5489BUVV628VP4",
+        "date":  "2027-05-09",
+        "status":  "no_show",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBK4S000000VS5489BUVV628VP4",
+        "date":  "2027-05-09",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBK6S000000VS5489BUVV628VP4",
+        "date":  "2027-05-09",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "SV Kölschhausen II"
+                 }
+    },
+    {
+        "id":  "0318UEBKF4000000VS5489BUVV628VP4",
+        "date":  "2027-05-09",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  "0318UEBKH4000000VS5489BUVV628VP4",
+        "date":  "2027-05-09",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  "0318UEBKJC000000VS5489BUVV628VP4",
+        "date":  "2027-05-09",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  "0318UEBKD0000000VS5489BUVV628VP4",
+        "date":  "2027-05-09",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2027-05-09",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBJR0000000VS5489BUVV628VP4",
+        "date":  "2027-05-15",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Waldsolms III"
+                 },
+        "away":  {
+                     "name":  "FC Werdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBK2S000000VS5489BUVV628VP4",
+        "date":  "2027-05-15",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  "FC Cleeberg III"
+                 }
+    },
+    {
+        "id":  "0318UEBJH8000000VS5489BUVV628VP4",
+        "date":  "2027-05-15",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 },
+        "away":  {
+                     "name":  "FC Reiskirchen"
+                 }
+    },
+    {
+        "id":  "0318UEBJJ8000000VS5489BUVV628VP4",
+        "date":  "2027-05-15",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SpVgg. Lemp II"
+                 },
+        "away":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBJL8000000VS5489BUVV628VP4",
+        "date":  "2027-05-15",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 },
+        "away":  {
+                     "name":  "TSV Steindorf II"
+                 }
+    },
+    {
+        "id":  "0318UEBJV4000000VS5489BUVV628VP4",
+        "date":  "2027-05-15",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Hohenahr II"
+                 },
+        "away":  {
+                     "name":  "SF Katzenfurt"
+                 }
+    },
+    {
+        "id":  "0318UEBJT4000000VS5489BUVV628VP4",
+        "date":  "2027-05-15",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FSV Berghausen"
+                 },
+        "away":  {
+                     "name":  "TSV Blasbach II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2027-05-15",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    },
+    {
+        "id":  "0318UEBJ18000000VS5489BUVV628VP4",
+        "date":  "2027-05-23",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Cleeberg III"
+                 },
+        "away":  {
+                     "name":  "SG Eintracht 05 Wetzlar II"
+                 }
+    },
+    {
+        "id":  "0318UEBJ74000000VS5489BUVV628VP4",
+        "date":  "2027-05-23",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Blasbach II"
+                 },
+        "away":  {
+                     "name":  "SG Hohenahr II"
+                 }
+    },
+    {
+        "id":  "0318UEBJ94000000VS5489BUVV628VP4",
+        "date":  "2027-05-23",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Werdorf II"
+                 },
+        "away":  {
+                     "name":  "FSV Berghausen"
+                 }
+    },
+    {
+        "id":  "0318UEBJB4000000VS5489BUVV628VP4",
+        "date":  "2027-05-23",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "TSV Steindorf II"
+                 },
+        "away":  {
+                     "name":  "SG Waldsolms III"
+                 }
+    },
+    {
+        "id":  "0318UEBJD8000000VS5489BUVV628VP4",
+        "date":  "2027-05-23",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SG Nauborn/Laufdorf II"
+                 },
+        "away":  {
+                     "name":  "SG Biskirchen/Ulmtal II"
+                 }
+    },
+    {
+        "id":  "0318UEBJ54000000VS5489BUVV628VP4",
+        "date":  "2027-05-23",
+        "status":  "no_show",
+        "home":  {
+                     "name":  "SF Katzenfurt"
+                 },
+        "away":  {
+                     "name":  "FC Genclerbirligi Wetzlar zg."
+                 }
+    },
+    {
+        "id":  "0318UEBJF8000000VS5489BUVV628VP4",
+        "date":  "2027-05-23",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "FC Reiskirchen"
+                 },
+        "away":  {
+                     "name":  "SpVgg. Lemp II"
+                 }
+    },
+    {
+        "id":  null,
+        "date":  "2027-05-23",
+        "status":  "scheduled",
+        "home":  {
+                     "name":  "SV Kölschhausen II"
+                 },
+        "away":  {
+                     "name":  ""
+                 }
+    }
+]

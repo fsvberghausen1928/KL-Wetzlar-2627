@@ -1,0 +1,395 @@
+{
+  "code": 200,
+  "msg": "OK",
+  "pipeline_metadata": {
+    "source": "FUSSBALL.DE team squad page",
+    "source_url": "https://www.fussball.de/ajax.team.squad/-/team-id/011MIBB2NS000000VTVG0001VTR8C1K7/saison_id/2627",
+    "last_successful_fetch_utc": "2026-11-29T18:54:20Z"
+  },
+  "data": {
+    "team_id": "011MIBB2NS000000VTVG0001VTR8C1K7",
+    "season": "2627",
+    "kind": "squad",
+    "columns": [
+      "Spieler",
+      "Einsätze",
+      "Einsatzminuten",
+      "Tore"
+    ],
+    "count": 31,
+    "players": [
+      {
+        "player_id": "02J5L3KOGK000000VUM1DNOGVSVVBPR7",
+        "name": "Kuhno, Rico",
+        "appearances": 15,
+        "minutes": 1350,
+        "goals": 14,
+        "cells": [
+          "15",
+          "1350",
+          "14"
+        ]
+      },
+      {
+        "player_id": "0284UPICVO000000VS541L4JVSBJBS1R",
+        "name": "Buja, Arjanit",
+        "appearances": 15,
+        "minutes": 1332,
+        "goals": 15,
+        "cells": [
+          "15",
+          "1332",
+          "15"
+        ]
+      },
+      {
+        "player_id": "02Q4MA8EHS000000VUM1D52FVUQ75D3A",
+        "name": "Nowacki, David",
+        "appearances": 14,
+        "minutes": 1260,
+        "goals": 2,
+        "cells": [
+          "14",
+          "1260",
+          "2"
+        ]
+      },
+      {
+        "player_id": "02MV2TLEAG000000VUM1DNQ8VVTS7KFC",
+        "name": "Schnorr, Lukas",
+        "appearances": 14,
+        "minutes": 1216,
+        "goals": 0,
+        "cells": [
+          "14",
+          "1216",
+          "0"
+        ]
+      },
+      {
+        "player_id": "013JRO4GR8000000VV0AG811VVEO90M0",
+        "name": "Ibrisimovic, Ajdin",
+        "appearances": 14,
+        "minutes": 1090,
+        "goals": 0,
+        "cells": [
+          "14",
+          "1090",
+          "0"
+        ]
+      },
+      {
+        "player_id": "028NT344NO000000VS541L4JVV547HU2",
+        "name": "Oezyigit, Birhat",
+        "appearances": 13,
+        "minutes": 1069,
+        "goals": 1,
+        "cells": [
+          "13",
+          "1069",
+          "1"
+        ]
+      },
+      {
+        "player_id": "02H35Q5AHG000000VUM1DNOEVT3137H2",
+        "name": "Guenduez, Baran",
+        "appearances": 13,
+        "minutes": 1047,
+        "goals": 2,
+        "cells": [
+          "13",
+          "1047",
+          "2"
+        ]
+      },
+      {
+        "player_id": "01UDEP6UQK000000VS541L4GVSGMANGP",
+        "name": "Olt, Thomas",
+        "appearances": 12,
+        "minutes": 1060,
+        "goals": 0,
+        "cells": [
+          "12",
+          "1060",
+          "0"
+        ]
+      },
+      {
+        "player_id": "020T8L42I0000000VS541L4KVTSFIJKI",
+        "name": "Jarzmik, Oliver",
+        "appearances": 12,
+        "minutes": 961,
+        "goals": 1,
+        "cells": [
+          "12",
+          "961",
+          "1"
+        ]
+      },
+      {
+        "player_id": "01E0V6C3GS000000VV0AG811VV3NGFGD",
+        "name": "Rostami, Amir Hossein",
+        "appearances": 11,
+        "minutes": 850,
+        "goals": 0,
+        "cells": [
+          "11",
+          "850",
+          "0"
+        ]
+      },
+      {
+        "player_id": "031TPQ0DGK000000VUM1D52NVSV3C01I",
+        "name": "Harrison, Aaron",
+        "appearances": 9,
+        "minutes": 457,
+        "goals": 0,
+        "cells": [
+          "9",
+          "457",
+          "0"
+        ]
+      },
+      {
+        "player_id": "0248056G04000000VS541L4FVVS8ELGF",
+        "name": "Assmann, Maurice",
+        "appearances": 8,
+        "minutes": 606,
+        "goals": 1,
+        "cells": [
+          "8",
+          "606",
+          "1"
+        ]
+      },
+      {
+        "player_id": "02JJEBU28O000000VUM1DNOUVSM355NH",
+        "name": "Staudt, Florin",
+        "appearances": 8,
+        "minutes": 456,
+        "goals": 1,
+        "cells": [
+          "8",
+          "456",
+          "1"
+        ]
+      },
+      {
+        "player_id": "02GIVJT3T0000000VUM1DNPLVVHELH0O",
+        "name": "Tigani, Albijon",
+        "appearances": 8,
+        "minutes": 412,
+        "goals": 0,
+        "cells": [
+          "8",
+          "412",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QI3KIS000000VV0AG85VVUJPKL05",
+        "name": "Javaid, Waqas",
+        "appearances": 7,
+        "minutes": 390,
+        "goals": 2,
+        "cells": [
+          "7",
+          "390",
+          "2"
+        ]
+      },
+      {
+        "player_id": "00T39AJ9L8000000VV0AG80NVTLMHGOH",
+        "name": "Hedrich, Daniel",
+        "appearances": 5,
+        "minutes": 260,
+        "goals": 0,
+        "cells": [
+          "5",
+          "260",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02C0OIRI38000000VS5489B6VTHRT8R7",
+        "name": "Elezaj, Gazmend",
+        "appearances": 5,
+        "minutes": 116,
+        "goals": 0,
+        "cells": [
+          "5",
+          "116",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02MEGOHAVG000000VS5489B6VV4M48GU",
+        "name": "Gerikhanov, Adam",
+        "appearances": 4,
+        "minutes": 360,
+        "goals": 1,
+        "cells": [
+          "4",
+          "360",
+          "1"
+        ]
+      },
+      {
+        "player_id": "01RRBIV4CG000000VS541L4KVT2B3K44",
+        "name": "Kaplan, Akan",
+        "appearances": 4,
+        "minutes": 360,
+        "goals": 0,
+        "cells": [
+          "4",
+          "360",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00S9GNJG80000000VV0AG811VTP102JQ",
+        "name": "Korkmaz, Muhammed Yaser",
+        "appearances": 4,
+        "minutes": 360,
+        "goals": 0,
+        "cells": [
+          "4",
+          "360",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QF361S000000VV0AG85VVUJPKL05",
+        "name": "Yilmaz, Ugur",
+        "appearances": 4,
+        "minutes": 178,
+        "goals": 0,
+        "cells": [
+          "4",
+          "178",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02412O5N60000000VS541L4IVUC0OHTB",
+        "name": "Sariguel, Seskin",
+        "appearances": 4,
+        "minutes": 83,
+        "goals": 0,
+        "cells": [
+          "4",
+          "83",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9R68PR8000000VV0AG85VVUJPKL05",
+        "name": "Eckstein, Johannes",
+        "appearances": 3,
+        "minutes": 270,
+        "goals": 3,
+        "cells": [
+          "3",
+          "270",
+          "3"
+        ]
+      },
+      {
+        "player_id": "01LNGL7SBC000000VS541L4GVS3HIN4D",
+        "name": "Kizgin, Anil",
+        "appearances": 2,
+        "minutes": 135,
+        "goals": 0,
+        "cells": [
+          "2",
+          "135",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QGNNVK000000VV0AG85VVUJPKL05",
+        "name": "Aktas, Sedat",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 0,
+        "cells": [
+          "1",
+          "90",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QKVT08000000VV0AG85VVUJPKL05",
+        "name": "Jarrah, Ali",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 0,
+        "cells": [
+          "1",
+          "90",
+          "0"
+        ]
+      },
+      {
+        "player_id": "028BV8IEL0000000VS541L4JVTA6SG6U",
+        "name": "Sadoun, Bahaeddin",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 1,
+        "cells": [
+          "1",
+          "90",
+          "1"
+        ]
+      },
+      {
+        "player_id": "02BV5FMF04000000VUM1DNOVVU3NJLA4",
+        "name": "Tigani, Erion",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 1,
+        "cells": [
+          "1",
+          "90",
+          "1"
+        ]
+      },
+      {
+        "player_id": "02BP424FD8000000VS5489B5VU8L8AAQ",
+        "name": "Zandnan, Nori Khiro Qasim",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 0,
+        "cells": [
+          "1",
+          "90",
+          "0"
+        ]
+      },
+      {
+        "player_id": "031B3CEFBG000000VS5489C1VSN5ODGG",
+        "name": "Ergün, Ilhan",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QKOUG0000000VV0AG85VVUJPKL05",
+        "name": "Sautner, Erich",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ]
+  }
+}

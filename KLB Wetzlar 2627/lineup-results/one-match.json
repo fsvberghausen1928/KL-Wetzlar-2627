@@ -1,0 +1,108 @@
+{
+  "code": 200,
+  "msg": "OK",
+  "data": {
+    "id": "0318UCALK0000000VS5489BUVV628VP4",
+    "url": "https://www.fussball.de/spiel/tsv-albshausen-fc-schoeffengrund-ii/-/spiel/0318UCALK0000000VS5489BUVV628VP4",
+    "competition_id": "0318UBU9JK000009VS5489BUVV628VP4-G",
+    "competition": "KLB Wetzlar",
+    "date": "2026-08-02",
+    "time": "15:00",
+    "venue": "Rasenplatz, RP Solms-Albshausen, Leipziger Str., 35606 Solms",
+    "matchday": "1. Spieltag",
+    "match_number": "340161003",
+    "home": {
+      "name": "TSV Albshausen",
+      "team_id": "011MIC89TS000000VTVG0001VTR8C1K7",
+      "club_id": "00ES8GN9IO0000A8VV0AG08LVUPGND5I",
+      "logo_url": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/00ES8GN9IO0000A8VV0AG08LVUPGND5I/verband/0123456789ABCDEF0123456700004170",
+      "url": "https://www.fussball.de/mannschaft/tsv-albshausen-tsv-albshausen-hessen/-/saison/2627/team-id/011MIC89TS000000VTVG0001VTR8C1K7"
+    },
+    "away": {
+      "name": "FC Schöffengrund II",
+      "team_id": "02I99B9H1S000000VS5489B2VSVC88K8",
+      "club_id": "023N9Q2H1O000000VS54898FVUC5MF3K",
+      "logo_url": "https://www.fussball.de/export.media/-/action/getLogo/format/0/id/023N9Q2H1O000000VS54898FVUC5MF3K/verband/0123456789ABCDEF0123456700004170",
+      "url": "https://www.fussball.de/mannschaft/fc-schoeffengrund-ii-fc-schoeffengrund-hessen/-/saison/2627/team-id/02I99B9H1S000000VS5489B2VSVC88K8"
+    },
+    "home_score": 2,
+    "away_score": 1,
+    "halftime_score": "1 : 1",
+    "status": "finished",
+    "referee": "Mario Schmitz",
+    "home_goals": [],
+    "away_goals": [
+      {
+        "minute": 31,
+        "player": "Sebastian Chmura"
+      }
+    ],
+    "events": [
+      {
+        "minute": 6,
+        "type": "goal",
+        "side": "home"
+      },
+      {
+        "minute": 19,
+        "type": "yellow-card",
+        "side": "away"
+      },
+      {
+        "minute": 25,
+        "type": "substitute",
+        "side": "home"
+      },
+      {
+        "minute": 25,
+        "type": "substitute",
+        "side": "away"
+      },
+      {
+        "minute": 31,
+        "type": "goal",
+        "side": "away"
+      },
+      {
+        "minute": 42,
+        "type": "yellow-card",
+        "side": "home"
+      },
+      {
+        "minute": 43,
+        "type": "yellow-card",
+        "side": "home"
+      },
+      {
+        "minute": 55,
+        "type": "substitute",
+        "side": "home"
+      },
+      {
+        "minute": 77,
+        "type": "substitute",
+        "side": "home"
+      },
+      {
+        "minute": 77,
+        "type": "substitute",
+        "side": "away"
+      },
+      {
+        "minute": 81,
+        "type": "substitute",
+        "side": "away"
+      },
+      {
+        "minute": 83,
+        "type": "goal",
+        "side": "home"
+      },
+      {
+        "minute": 84,
+        "type": "yellow-card",
+        "side": "away"
+      }
+    ]
+  }
+}

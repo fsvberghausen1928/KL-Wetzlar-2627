@@ -1,0 +1,719 @@
+{
+  "code": 200,
+  "msg": "OK",
+  "pipeline_metadata": {
+    "source": "FUSSBALL.DE team squad page",
+    "source_url": "https://www.fussball.de/ajax.team.squad/-/team-id/02T94TVGFC000000VS5489BRVTHNGU03/saison_id/2627",
+    "last_successful_fetch_utc": "2026-11-29T18:54:28Z"
+  },
+  "data": {
+    "team_id": "02T94TVGFC000000VS5489BRVTHNGU03",
+    "season": "2627",
+    "kind": "squad",
+    "columns": [
+      "Spieler",
+      "Einsätze",
+      "Einsatzminuten",
+      "Tore"
+    ],
+    "count": 58,
+    "players": [
+      {
+        "player_id": "00R9R4LP20000000VV0AG85VVUJPKL05",
+        "name": "Richter, Martin",
+        "appearances": 14,
+        "minutes": 698,
+        "goals": 1,
+        "cells": [
+          "14",
+          "698",
+          "1"
+        ]
+      },
+      {
+        "player_id": "01I5ISTG04000000VV0AG80NVTCNHMSH",
+        "name": "Vorlaender, Nils",
+        "appearances": 13,
+        "minutes": 1142,
+        "goals": 0,
+        "cells": [
+          "13",
+          "1142",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01ER2TPHUS000000VV0AG80NVUKFI3C5",
+        "name": "Moritz, Reuther",
+        "appearances": 13,
+        "minutes": 284,
+        "goals": 0,
+        "cells": [
+          "13",
+          "284",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01HENFS5AG000000VV0AG811VT7MHQ35",
+        "name": "Seipp, Bastian",
+        "appearances": 12,
+        "minutes": 1080,
+        "goals": 0,
+        "cells": [
+          "12",
+          "1080",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01H7VBKR1C000000VV0AG80NVU0KME8M",
+        "name": "Schneider, Alexander",
+        "appearances": 11,
+        "minutes": 990,
+        "goals": 0,
+        "cells": [
+          "11",
+          "990",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02GEMVK05K000000VUM1DNPDVUD36GTN",
+        "name": "Littau, Pascal",
+        "appearances": 11,
+        "minutes": 977,
+        "goals": 12,
+        "cells": [
+          "11",
+          "977",
+          "12"
+        ]
+      },
+      {
+        "player_id": "020S7A0I64000000VS541L4JVSD3QUBL",
+        "name": "Sielu Tewelde, Esrom",
+        "appearances": 11,
+        "minutes": 929,
+        "goals": 0,
+        "cells": [
+          "11",
+          "929",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02IHAP28D0000000VUM1DNPKVUHQP6NJ",
+        "name": "Hahn, Tim",
+        "appearances": 10,
+        "minutes": 900,
+        "goals": 1,
+        "cells": [
+          "10",
+          "900",
+          "1"
+        ]
+      },
+      {
+        "player_id": "02MJ85EDL4000000VUM1DNORVTA0CC9T",
+        "name": "Minaew, Nils",
+        "appearances": 9,
+        "minutes": 746,
+        "goals": 0,
+        "cells": [
+          "9",
+          "746",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02G54DDKBS000000VUM1DNP7VUO8NB1V",
+        "name": "Walter, Jonas",
+        "appearances": 9,
+        "minutes": 741,
+        "goals": 2,
+        "cells": [
+          "9",
+          "741",
+          "2"
+        ]
+      },
+      {
+        "player_id": "02BKIIH38C000000VUM1DNOPVUFVGEHD",
+        "name": "Sollich, David",
+        "appearances": 9,
+        "minutes": 690,
+        "goals": 1,
+        "cells": [
+          "9",
+          "690",
+          "1"
+        ]
+      },
+      {
+        "player_id": "02RF61S94K000000VUM1D57VVUF7U1C9",
+        "name": "Foual, Omar",
+        "appearances": 9,
+        "minutes": 656,
+        "goals": 0,
+        "cells": [
+          "9",
+          "656",
+          "0"
+        ]
+      },
+      {
+        "player_id": "031R8LBP3K000000VS5489C1VUBH8M5E",
+        "name": "Zain Aldeen, Fawal",
+        "appearances": 8,
+        "minutes": 498,
+        "goals": 1,
+        "cells": [
+          "8",
+          "498",
+          "1"
+        ]
+      },
+      {
+        "player_id": "01RFLRBMEO000000VS548984VSPMUE7U",
+        "name": "Foual, Abdullah",
+        "appearances": 7,
+        "minutes": 630,
+        "goals": 1,
+        "cells": [
+          "7",
+          "630",
+          "1"
+        ]
+      },
+      {
+        "player_id": "02MFB1NH3O000000VUM1DNQ1VU76547P",
+        "name": "Wolf, Iain Christopher",
+        "appearances": 7,
+        "minutes": 602,
+        "goals": 0,
+        "cells": [
+          "7",
+          "602",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9R7M3HK000000VV0AG85VVUJPKL05",
+        "name": "Felsinger, Friedrich",
+        "appearances": 6,
+        "minutes": 540,
+        "goals": 4,
+        "cells": [
+          "6",
+          "540",
+          "4"
+        ]
+      },
+      {
+        "player_id": "01ID05P4CS000000VV0AG811VV3U2VDU",
+        "name": "Hardt, Alexander",
+        "appearances": 6,
+        "minutes": 476,
+        "goals": 1,
+        "cells": [
+          "6",
+          "476",
+          "1"
+        ]
+      },
+      {
+        "player_id": "00VLBH1U9G000000VV0AG80NVVO0ALEL",
+        "name": "Martin, Nils",
+        "appearances": 6,
+        "minutes": 464,
+        "goals": 0,
+        "cells": [
+          "6",
+          "464",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QNCH18000000VV0AG85VVUJPKL05",
+        "name": "Spaeth, Niklas Luca",
+        "appearances": 5,
+        "minutes": 450,
+        "goals": 2,
+        "cells": [
+          "5",
+          "450",
+          "2"
+        ]
+      },
+      {
+        "player_id": "01TT61PNO0000000VS541L4KVTRGIK6D",
+        "name": "Arnold, Pascal",
+        "appearances": 5,
+        "minutes": 374,
+        "goals": 1,
+        "cells": [
+          "5",
+          "374",
+          "1"
+        ]
+      },
+      {
+        "player_id": "02CCQUFHS0000000VUM1DNQCVS6OGM22",
+        "name": "Jimenez De Pablo, Leon",
+        "appearances": 4,
+        "minutes": 360,
+        "goals": 0,
+        "cells": [
+          "4",
+          "360",
+          "0"
+        ]
+      },
+      {
+        "player_id": "012EGSH6BS000000VV0AG811VT0ERRLN",
+        "name": "Schimmel, Tim",
+        "appearances": 4,
+        "minutes": 333,
+        "goals": 0,
+        "cells": [
+          "4",
+          "333",
+          "0"
+        ]
+      },
+      {
+        "player_id": "013PAK6LLO000000VV0AG811VSK3P27M",
+        "name": "Yilmaz, Ridvan",
+        "appearances": 4,
+        "minutes": 286,
+        "goals": 0,
+        "cells": [
+          "4",
+          "286",
+          "0"
+        ]
+      },
+      {
+        "player_id": "028HCP47RO000000VS5489B5VVSEQ89N",
+        "name": "Koch, Linus",
+        "appearances": 4,
+        "minutes": 213,
+        "goals": 0,
+        "cells": [
+          "4",
+          "213",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01JKJ81SI0000000VV0AG811VSS616BA",
+        "name": "Tropp, Louis",
+        "appearances": 4,
+        "minutes": 145,
+        "goals": 0,
+        "cells": [
+          "4",
+          "145",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9R6I7GC000000VV0AG85VVUJPKL05",
+        "name": "Schoener, Steve",
+        "appearances": 3,
+        "minutes": 270,
+        "goals": 0,
+        "cells": [
+          "3",
+          "270",
+          "0"
+        ]
+      },
+      {
+        "player_id": "0178M159D4000000VV0AG811VSQ79T93",
+        "name": "Trommer, Colin",
+        "appearances": 3,
+        "minutes": 203,
+        "goals": 0,
+        "cells": [
+          "3",
+          "203",
+          "0"
+        ]
+      },
+      {
+        "player_id": "021G6MKU8K000000VS541L4GVVCT9BO4",
+        "name": "Hofmann, Maxim",
+        "appearances": 3,
+        "minutes": 180,
+        "goals": 0,
+        "cells": [
+          "3",
+          "180",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01JKJ7MI78000000VV0AG80NVS90JIM1",
+        "name": "Alt, Lukas",
+        "appearances": 3,
+        "minutes": 137,
+        "goals": 0,
+        "cells": [
+          "3",
+          "137",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02FUV008L8000000VUM1DNOSVU169VS9",
+        "name": "Hofmann, Tim",
+        "appearances": 2,
+        "minutes": 180,
+        "goals": 2,
+        "cells": [
+          "2",
+          "180",
+          "2"
+        ]
+      },
+      {
+        "player_id": "00OHGKL5CG000000VV0AG83KVSJ5737U",
+        "name": "Leyendecker, Jan Lukas",
+        "appearances": 2,
+        "minutes": 180,
+        "goals": 0,
+        "cells": [
+          "2",
+          "180",
+          "0"
+        ]
+      },
+      {
+        "player_id": "026D9350AC000000VS541L4GVTGJTMSI",
+        "name": "Petry, Sascha",
+        "appearances": 2,
+        "minutes": 73,
+        "goals": 0,
+        "cells": [
+          "2",
+          "73",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02N70T7ET4000000VUM1DNOQVS2VF26E",
+        "name": "Weber, Moritz",
+        "appearances": 2,
+        "minutes": 69,
+        "goals": 0,
+        "cells": [
+          "2",
+          "69",
+          "0"
+        ]
+      },
+      {
+        "player_id": "020M5IC0J4000000VS541L4KVTGHFTTG",
+        "name": "Arnold, Keanu",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 0,
+        "cells": [
+          "1",
+          "90",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9R0LCQ0000000VV0AG85VVUJPKL05",
+        "name": "Cornelius, Steffen",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 0,
+        "cells": [
+          "1",
+          "90",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QLDPGK000000VV0AG85VVUJPKL05",
+        "name": "Kiehl, Benito",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 0,
+        "cells": [
+          "1",
+          "90",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9R3LN7C000000VV0AG85VVUJPKL05",
+        "name": "Nagler, Mike",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 0,
+        "cells": [
+          "1",
+          "90",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9R3EACG000000VV0AG85VVUJPKL05",
+        "name": "Rücker, Dennis",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 0,
+        "cells": [
+          "1",
+          "90",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01B3KF9KK8000000VV0AG80NVUQACAMB",
+        "name": "Schaefer, Noah",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 0,
+        "cells": [
+          "1",
+          "90",
+          "0"
+        ]
+      },
+      {
+        "player_id": "03029RDGLO000000VS5489C1VSD44AES",
+        "name": "Hormel, Benjamin",
+        "appearances": 1,
+        "minutes": 71,
+        "goals": 0,
+        "cells": [
+          "1",
+          "71",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QVGD0G000000VV0AG85VVUJPKL05",
+        "name": "Irmer, Christian",
+        "appearances": 1,
+        "minutes": 55,
+        "goals": 0,
+        "cells": [
+          "1",
+          "55",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02854KCKA4000000VS541L4IVS9MRAA6",
+        "name": "Rosenkranz, Jannick",
+        "appearances": 1,
+        "minutes": 11,
+        "goals": 0,
+        "cells": [
+          "1",
+          "11",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01MQVB083C000000VV0AG811VUS09BF6",
+        "name": "Dross, Aaron",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QIS3SS000000VV0AG85VVUJPKL05",
+        "name": "Kaufmann, David",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9R4U78S000000VV0AG85VVUJPKL05",
+        "name": "Klose, Dominik",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9R1L37C000000VV0AG85VVUJPKL05",
+        "name": "Knapp, Nils",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01TKRG26JK000000VS541L4GVTSCESQI",
+        "name": "Kunz, Julian",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01H34OA20S000000VV0AG80NVUPPRA15",
+        "name": "Kurz, Niklas",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02TMC50K2S000000VS5489C2VSVP7U18",
+        "name": "Leliuk, Bohdan",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9R5KVTK000000VV0AG85VVUJPKL05",
+        "name": "Leng, Dennis",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01HARH6PK0000000VV0AG80NVU0KME8M",
+        "name": "Linn, Noah",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02BLA8R6NC000000VUM1DNPIVSSNP3E2",
+        "name": "Pilawa, Jan",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02NQ4D9STK000000VUM1DNQBVS0EAMTO",
+        "name": "Pilawa, Niklas",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02IOTDIDKK000000VUM1DNOIVUPC128C",
+        "name": "Rumpf, Maximilian",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QL36F0000000VV0AG85VVUJPKL05",
+        "name": "Schmidt, Patrick",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9R5Q8KG000000VV0AG85VVUJPKL05",
+        "name": "Schneider, Peter",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "017HML2B74000000VV0AG811VVJ2MRI4",
+        "name": "Schweitzer, Arne Larsen",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QGEQ04000000VV0AG85VVUJPKL05",
+        "name": "Schweitzer, Kevin",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ]
+  }
+}

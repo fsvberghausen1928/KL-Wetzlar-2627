@@ -1,0 +1,41 @@
+# KL Wetzlar data pipeline
+
+Run the shared pipeline manually from this folder in PowerShell:
+
+```powershell
+.\run-pipeline.ps1
+```
+
+By default it processes KLB, KLC, and KLC 2 in sequence. It first refreshes the per-team squad statistics for all selected leagues, then fetches matchday lineups and match details, merges those JSON files, and updates the league workbooks. Close the workbooks in Excel before running it so Windows can replace them.
+
+Useful options:
+
+```powershell
+.\run-pipeline.ps1 -PlanOnly
+.\run-pipeline.ps1 -League KLC
+.\run-pipeline.ps1 -League KLC2 -RefreshLineups -RefreshDetails
+.\run-pipeline.ps1 -SkipLineups
+.\run-pipeline.ps1 -League KLC -SkipWorkbook
+```
+
+`-PlanOnly` validates local inputs without making web requests or changing files. Squad statistics are refreshed on every normal run from the team IDs in each league's `team_ids.json`; the lineup and match-detail stages retain their existing resume behavior. `-RefreshLineups` and `-RefreshDetails` force those stages to fetch again. Use `-SkipLineups` or `-SkipDetails` only when the corresponding cached outputs are already present. `-SkipWorkbook` fetches and merges data without changing Excel.
+
+During live runs, PowerShell shows a percentage progress bar for lineup fetching, and match-detail fetching displays its own updating percentage bar in the terminal. Progress is per fetch stage and resets for each league; it is not an overall ETA.
+
+The pipeline uses:
+
+- KLB: `KLB Wetzlar 2627\lineup-results\matches.json`
+- KLC: `KLC Wetzlar 2627\lineup-results\matches.json` (the former simplified file is retained as `matches-simplified.json`)
+- KLC 2: `KLC 2 Wetzlar 2627\lineup-results\matches.json`
+
+It updates `KLB Teams 2627.xlsx`, `KLC 1 Teams 2627.xlsx`, and `KLC 2 Wetzlar 2627.xlsx` from the pipeline root, alongside `run-pipeline.ps1`. The per-team squad JSON files remain in each league's `Teams\` folder. Workbook columns are kept in this order: `Player ID`, `Name`, `Appearances`, `Starter`, `substitute`, `Minutes`, `Goals`, `Torwart`, `Unused Torwart`, `Cleansheet`, `Captain`.
+
+The team-stat stage fetches each team's squad page using its ID in `team_ids.json`, then updates the corresponding per-team squad JSON file by team ID. It creates a file for a listed team that does not yet have one. Pages explicitly marked as unpublished are skipped and any existing JSON for that team is preserved. If another team page fails to fetch or parse, that league's existing squad files are preserved and later pipeline stages do not run. When a page uses a font missing from `glyph-map.json`, the fetcher reuses names from the existing squad file or cached `players.csv`; an otherwise unknown player's name is left blank rather than guessed, while their statistics are retained. The workbook updater uses the refreshed files for base `Appearances`, `Minutes`, and `Goals` values. Players absent from those files but present in completed-match lineups are added with `Appearances` equal to their starter count and blank minutes, matching the current KLB handling. The `substitute` count means named in the matchday squad, not confirmed minutes played. Only `finished` and `completed` matches contribute to the match-derived columns.
+
+Every normal run creates or refreshes `pipeline-reports\team-data-availability.csv` for the selected leagues. It records each team's fetch status (`Updated`, `Unpublished`, `Failed`, or `Not committed`), saved/refreshed player counts, unresolved names, last successful refresh, and reconciliation results. After a successful run, the runner also displays a compact per-team table in the terminal. The report keeps the last successful refresh time when a page is unavailable or a league's staged updates are not committed.
+
+The updater validates squad-file structure and player IDs before reconciliation; invalid files stop the update with an explicit error. Reconciliation compares published appearances with locally counted starts and finished matches, compares player goals with identifiable match goal events, and notes lineup player IDs missing from published squad data. These reconciliation findings are diagnostic warnings and do not stop the pipeline. Unpublished teams are marked `Not checked`, rather than treated as having zero statistics. `-PlanOnly` does not create the report or run reconciliation.
+
+This runner does not refresh fixture schedules; they remain local inputs and must be updated separately when they change.
+
+For setting up the pipeline on another Windows computer, see [REQUIREMENTS.md](./REQUIREMENTS.md). Python dependencies are listed in [requirements.txt](./requirements.txt). [CONVERSATION-LOG.md](./CONVERSATION-LOG.md) summarizes the project history and current handoff state. The recommended handoff is a ZIP of the complete folder with its directory structure preserved.
