@@ -424,11 +424,15 @@ def refresh_team_stats(
                 },
             }
             staged.append((destinations[team_id], staged_content))
+            unresolved_player_ids = [
+                player["player_id"] for player in players if not player["name"]
+            ]
             outcomes[team_id] = {
                 "availability_status": "Updated",
                 "players_in_file": len(players),
                 "players_refreshed": len(players),
-                "unresolved_name_count": sum(not player["name"] for player in players),
+                "unresolved_name_count": len(unresolved_player_ids),
+                "unresolved_player_ids": "; ".join(unresolved_player_ids),
                 "last_successful_fetch_utc": run_at,
                 "notes": "; ".join(warnings),
             }
@@ -446,6 +450,7 @@ def refresh_team_stats(
                 "players_in_file": saved_counts[team_id],
                 "players_refreshed": "",
                 "unresolved_name_count": "",
+                "unresolved_player_ids": "",
                 "last_successful_fetch_utc": saved_last_success[team_id],
                 "notes": (
                     "No published squad page; prior JSON retained."
@@ -465,6 +470,7 @@ def refresh_team_stats(
                 "players_in_file": saved_counts[team_id],
                 "players_refreshed": "",
                 "unresolved_name_count": "",
+                "unresolved_player_ids": "",
                 "last_successful_fetch_utc": saved_last_success[team_id],
                 "notes": str(error),
             }
@@ -483,6 +489,7 @@ def refresh_team_stats(
                         "players_in_file": saved_counts[team_id],
                         "players_refreshed": "",
                         "unresolved_name_count": "",
+                        "unresolved_player_ids": "",
                         "last_successful_fetch_utc": saved_last_success[team_id],
                         "notes": "League refresh was not committed because another team failed.",
                     }

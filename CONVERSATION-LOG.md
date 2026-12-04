@@ -64,7 +64,7 @@ This is a chronological handoff summary of the 47 stored user-facing conversatio
 
 ## Availability reporting and reconciliation
 
-- Normal pipeline runs create `pipeline-reports\team-data-availability.csv` for the selected leagues. It records each team's availability status, saved/refreshed player counts, unresolved names, last successful refresh, and reconciliation outcome.
+- Normal pipeline runs create `pipeline-reports\team-data-availability.csv` for the selected leagues. It records each team's availability status, saved/refreshed player counts, unresolved-name count and player IDs, last successful refresh, and reconciliation outcome.
 - Fetch statuses are `Updated`, `Unpublished`, `Failed`, and `Not committed`. A failed page prevents all staged squad updates for that league from being committed. Unpublished pages retain saved data and are not treated as zero-stat teams.
 - The updater validates squad JSON structure and player IDs, then reconciles published appearances against local starts and finished matches, compares player goal totals against identifiable goal events, and reports lineup IDs absent from published squad data. Reconciliation warnings are informational and do not stop the pipeline.
 - `-PlanOnly` stays read-only and does not create the report or run reconciliation. No full live crawl has been run to generate or populate the new report.
@@ -78,3 +78,14 @@ This is a chronological handoff summary of the 47 stored user-facing conversatio
 - No live crawl was performed during the workbook relocation, package, or progress-bar changes.
 - Review each league’s `lineup-errors.json` and `match-details-errors.json` after live runs. The shared glyph map may need updating if FUSSBALL.DE changes its obfuscation fonts.
 - The tagged `RSV Büblingshausen III 2627.json` file was not part of the missing-team sheet work; it belongs to a different KLB team.
+
+## Player-name omission incident and correction
+
+- On 2026-12-04, the user identified that several player sheets contained player IDs but blank names, despite names being available in the fetched matchday lineup data.
+- Root cause: `scripts\merge-and-update.py` used lineup names to calculate match metrics but did not use them to populate the workbook. For players whose IDs were already present in a sheet, the updater preserved the existing blank `Name` value. The validation checked sheet headers and squad JSON structure/IDs, but did not require a player name, so it allowed the blank cells to be saved. Teams with unpublished squad pages were especially affected because they did not provide a named squad JSON roster.
+- Initial correction: the updater filled missing workbook names from matchday lineup `FirstName`/`LastName` and preserved valid existing/squad names. Focused tests covered lineup-name backfill and missing-name validation.
+- The lineup-name resolver also normalizes the observed Windows-1252/UTF-8 mojibake variants so valid accented spellings are not incorrectly treated as conflicting names.
+- The user's 10 requested team sheets were repaired from cached squad/lineup data: 56 blank names in KLC, 237 in KLC 2, and none in the KLB TSV Albshausen sheet (already populated). All player rows in those requested sheets now have names.
+- On 2026-12-04, the user noted that KLC 2's `TSV Albshausen II` sheet was another omitted case: all 33 player-name cells were blank. Fifteen IDs matched named rows in the Excel workbooks; with the user's approval to use local lineup data as well, all 33 names were filled from the cached squad/lineup sources and verified in the workbook.
+- The KLC 2 dry-run exposed a separate FC Spartak Wetzlar II squad record with no name in the cached lineups (`032OH5F1UG000000VS5489C2VSKIU8BJ`). The user then clarified that missing names must not stop the pipeline: keep the player ID row, leave its `Name` cell blank, and list the unresolved ID in the availability report for later resolution. The updater, report schema, terminal summary, tests, and documentation were changed to follow this policy.
+- With the revised behavior, `.\run-pipeline.ps1 -PlanOnly` passes for KLB, KLC, and KLC 2 even with the unresolved FC Spartak name; it is retained as a blank cell and reported. All 15 unit tests pass. No live crawl or workbook refresh was run.

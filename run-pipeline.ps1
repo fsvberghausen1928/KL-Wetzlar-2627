@@ -240,6 +240,7 @@ $availabilityRows |
         @{Name = "Players"; Expression = { $_.players_in_file } },
         @{Name = "Refreshed"; Expression = { $_.players_refreshed } },
         @{Name = "Unresolved"; Expression = { $_.unresolved_name_count } },
+        @{Name = "Unresolved IDs"; Expression = { $_.unresolved_player_ids } },
         @{Name = "Reconcile"; Expression = { $_.reconciliation_status } },
         @{Name = "Warnings"; Expression = { $_.reconciliation_warning_count } } |
     Format-Table -AutoSize -Wrap

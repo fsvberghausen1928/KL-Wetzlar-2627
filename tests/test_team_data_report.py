@@ -5,6 +5,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from openpyxl import Workbook, load_workbook
+
 
 scripts_directory = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(scripts_directory))
@@ -64,6 +66,16 @@ def match(match_id, goal_scored):
 
 
 class TeamDataReportTests(unittest.TestCase):
+    def create_player_workbook(self, path, name=None):
+        workbook = Workbook()
+        worksheet = workbook.active
+        worksheet["B1"] = TEAM_ID
+        for column, header in enumerate(merge_and_update.HEADERS, start=1):
+            worksheet.cell(5, column).value = header
+        worksheet["A6"] = PLAYER_ID
+        worksheet["B6"] = name
+        workbook.save(path)
+
     def test_initializes_report_with_saved_count_and_last_success(self):
         with tempfile.TemporaryDirectory() as temporary_directory:
             project = Path(temporary_directory)
@@ -93,6 +105,7 @@ class TeamDataReportTests(unittest.TestCase):
 
             self.assertEqual(row["availability_status"], "Pending")
             self.assertEqual(row["players_in_file"], "1")
+            self.assertEqual(row["unresolved_player_ids"], "")
             self.assertEqual(row["last_successful_fetch_utc"], LAST_SUCCESS)
             self.assertEqual(row["reconciliation_status"], "Pending")
 
@@ -166,6 +179,59 @@ class TeamDataReportTests(unittest.TestCase):
             self.assertEqual(row["reconciliation_status"], "Warning")
             self.assertEqual(row["reconciliation_warning_count"], "3")
             self.assertIn("starts exceed", row["reconciliation_warnings"])
+
+    def test_workbook_uses_lineup_name_for_existing_blank_player_row(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            workbook_path = Path(temporary_directory) / "teams.xlsx"
+            self.create_player_workbook(workbook_path)
+
+            merge_and_update.update_workbook(
+                workbook_path, {}, [match("MATCH001", False)], dry_run=False
+            )
+
+            workbook = load_workbook(workbook_path, data_only=True)
+            self.assertEqual(workbook.active["B6"].value, "One, Alice")
+            workbook.close()
+
+    def test_lineup_names_with_mojibake_resolve_to_clean_variant(self):
+        merged = [match("MATCH001", False), match("MATCH002", False)]
+        merged[0]["data"]["lineups"]["starters"][0]["LastName"] = "\u00d6mir"
+        merged[1]["data"]["lineups"]["starters"][0]["LastName"] = "\u00c3\u2013mir"
+
+        names = merge_and_update.collect_lineup_player_names(merged)
+
+        self.assertEqual(names[(TEAM_ID, PLAYER_ID)], "\u00d6mir, Alice")
+
+    def test_workbook_keeps_missing_name_and_reports_player_id(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            project = Path(temporary_directory)
+            workbook_path = project / "teams.xlsx"
+            self.create_player_workbook(workbook_path)
+            league_root = project / "KLC"
+            league_root.mkdir()
+            (league_root / "team_ids.json").write_text(
+                json.dumps([{"name": "Example Team", "teamId": TEAM_ID}]),
+                encoding="utf-8",
+            )
+            report_path = project / "availability.csv"
+            team_data_report.initialize_report(report_path, [("KLC", league_root)])
+
+            merge_and_update.update_workbook(
+                workbook_path,
+                {},
+                [],
+                dry_run=False,
+                report_path=report_path,
+                competition="KLC",
+            )
+
+            workbook = load_workbook(workbook_path, data_only=True)
+            self.assertEqual(workbook.active["A6"].value, PLAYER_ID)
+            self.assertIsNone(workbook.active["B6"].value)
+            workbook.close()
+            row = team_data_report.read_report(report_path)[0]
+            self.assertEqual(row["unresolved_name_count"], "1")
+            self.assertEqual(row["unresolved_player_ids"], PLAYER_ID)
 
 
 if __name__ == "__main__":

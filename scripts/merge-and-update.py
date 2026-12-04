@@ -65,6 +65,17 @@ def normalized_name(value):
     return re.sub(r"[^a-z0-9]", "", text.casefold())
 
 
+def repair_mojibake(value):
+    for encoding in ("cp1252", "latin-1"):
+        try:
+            repaired = value.encode(encoding).decode("utf-8")
+        except (UnicodeEncodeError, UnicodeDecodeError):
+            continue
+        if repaired != value:
+            return repaired
+    return value
+
+
 def score_value(value):
     if isinstance(value, bool):
         return None
@@ -239,6 +250,38 @@ def build_player_metrics(merged):
     return metrics, new_player_goals
 
 
+def collect_lineup_player_names(merged):
+    names = defaultdict(dict)
+    for item in merged:
+        data = match_data(item)
+        home_id = team_id_for_side(data, "Home")
+        away_id = team_id_for_side(data, "Away")
+        lineups = data.get("lineups") or {}
+        for player in (lineups.get("starters") or []) + (
+            lineups.get("substitutes") or []
+        ):
+            side = player.get("Side")
+            team_id = home_id if side == "Home" else away_id if side == "Away" else ""
+            pid = player_id(player)
+            if not team_id or not pid:
+                continue
+            first = str(player.get("FirstName") or "").strip()
+            last = str(player.get("LastName") or "").strip()
+            if not first and not last:
+                continue
+            name = repair_mojibake(
+                f"{last}, {first}" if first and last else last or first
+            )
+            if "\ufffd" in name:
+                continue
+            names[(team_id, pid)].setdefault(normalized_name(name), name)
+    return {
+        key: next(iter(candidates.values()))
+        for key, candidates in names.items()
+        if len(candidates) == 1
+    }
+
+
 def reconcile_team_stats(stats_by_team, merged, availability_by_team):
     metrics, match_goal_counts = build_player_metrics(merged)
     lineup_players = defaultdict(set)
@@ -391,11 +434,24 @@ def read_existing_players(worksheet, header_row):
     return players, order
 
 
-def update_workbook(workbook_path, stats_by_team, merged, dry_run):
+def update_workbook(
+    workbook_path,
+    stats_by_team,
+    merged,
+    dry_run,
+    report_path=None,
+    competition=None,
+):
+    if bool(report_path) != bool(competition):
+        raise ValueError(
+            "A competition name and availability report must be supplied together"
+        )
     metrics, goal_counts = build_player_metrics(merged)
+    lineup_names = collect_lineup_player_names(merged)
     workbook = load_workbook(workbook_path)
     updated_sheets = 0
     total_players = 0
+    unresolved_names_by_team = {}
 
     for worksheet in workbook.worksheets:
         team_id = str(worksheet.cell(1, 2).value or "").strip()
@@ -415,6 +471,10 @@ def update_workbook(workbook_path, stats_by_team, merged, dry_run):
                 order.append(pid)
             if player.get("name"):
                 roster[pid]["Name"] = player["name"]
+            elif not str(roster[pid].get("Name") or "").strip():
+                lineup_name = lineup_names.get((team_id, pid))
+                if lineup_name:
+                    roster[pid]["Name"] = lineup_name
             for field in ("appearances", "minutes", "goals"):
                 if player.get(field) is not None:
                     column = field.title()
@@ -426,18 +486,25 @@ def update_workbook(workbook_path, stats_by_team, merged, dry_run):
             if pid not in roster:
                 roster[pid] = {
                     "Player ID": pid,
-                    "Name": "",
+                    "Name": lineup_names.get((team_id, pid), ""),
                     "Appearances": values["starter"],
                     "Minutes": None,
                     "Goals": goal_counts.get((team_id, pid), 0),
                 }
                 order.append(pid)
+            elif not str(roster[pid].get("Name") or "").strip():
+                roster[pid]["Name"] = lineup_names.get((team_id, pid), "")
 
         for pid in order:
             row = roster[pid]
             row["Player ID"] = pid
             for header, metric_key in METRIC_KEYS.items():
                 row[header] = metrics.get((team_id, pid), {}).get(metric_key, 0)
+
+        missing_names = [
+            pid for pid in order if not str(roster[pid].get("Name") or "").strip()
+        ]
+        unresolved_names_by_team[team_id] = missing_names
 
         if not dry_run:
             for column, header in enumerate(HEADERS, start=1):
@@ -465,6 +532,19 @@ def update_workbook(workbook_path, stats_by_team, merged, dry_run):
                 temporary_path.unlink()
     else:
         workbook.close()
+
+    if report_path and not dry_run:
+        update_report_rows(
+            report_path,
+            competition,
+            {
+                team_id: {
+                    "unresolved_name_count": len(player_ids),
+                    "unresolved_player_ids": "; ".join(player_ids),
+                }
+                for team_id, player_ids in unresolved_names_by_team.items()
+            },
+        )
 
     return updated_sheets, total_players
 
@@ -587,7 +667,12 @@ def main():
             args.competition,
         )
     sheets, players = update_workbook(
-        args.workbook, stats_by_team, merged, dry_run=args.dry_run
+        args.workbook,
+        stats_by_team,
+        merged,
+        dry_run=args.dry_run,
+        report_path=args.availability_report,
+        competition=args.competition,
     )
     action = "Would refresh" if args.dry_run else "Refreshed"
     print(

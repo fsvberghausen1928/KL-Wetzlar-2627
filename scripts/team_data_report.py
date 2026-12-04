@@ -15,6 +15,7 @@ REPORT_FIELDS = [
     "players_in_file",
     "players_refreshed",
     "unresolved_name_count",
+    "unresolved_player_ids",
     "last_successful_fetch_utc",
     "reconciliation_status",
     "reconciliation_warning_count",
@@ -119,6 +120,7 @@ def initialize_report(report_path, leagues):
                     "players_in_file": saved.get("players_in_file", ""),
                     "players_refreshed": "",
                     "unresolved_name_count": "",
+                    "unresolved_player_ids": "",
                     "last_successful_fetch_utc": (
                         previous.get("last_successful_fetch_utc")
                         or saved.get("last_successful_fetch_utc")

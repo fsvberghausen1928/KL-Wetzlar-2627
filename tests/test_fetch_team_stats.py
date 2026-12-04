@@ -200,6 +200,38 @@ class FetchTeamStatsTests(unittest.TestCase):
                 report_rows[second_team_id]["availability_status"], "Updated"
             )
 
+    def test_unresolved_player_name_is_reported_with_its_player_id(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            project_root = Path(temporary_directory)
+            root = project_root / "KLB Wetzlar 2627"
+            teams_directory = root / "Teams"
+            teams_directory.mkdir(parents=True)
+            (root / "team_ids.json").write_text(
+                json.dumps([{"name": "First Team", "teamId": TEAM_ID}]),
+                encoding="utf-8",
+            )
+            (project_root / "glyph-map.json").write_text(
+                json.dumps({"font-a": {}}), encoding="utf-8"
+            )
+            report_path = project_root / "availability.csv"
+            team_data_report.initialize_report(report_path, [("KLB", root)])
+
+            with redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+                result = fetch_team_stats.refresh_team_stats(
+                    root,
+                    "2627",
+                    fetcher=Mock(
+                        return_value=squad_page(encoded_name="&#xE999;")
+                    ),
+                    report_file=report_path,
+                    competition="KLB",
+                )
+
+            self.assertEqual(result, 0)
+            report_row = team_data_report.read_report(report_path)[0]
+            self.assertEqual(report_row["unresolved_name_count"], "1")
+            self.assertEqual(report_row["unresolved_player_ids"], PLAYER_ID)
+
     def test_failed_team_fetch_does_not_replace_any_squad_files(self):
         with tempfile.TemporaryDirectory() as temporary_directory:
             project_root = Path(temporary_directory)
