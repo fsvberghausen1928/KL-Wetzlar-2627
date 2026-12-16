@@ -1,0 +1,630 @@
+{
+  "code": 200,
+  "msg": "OK",
+  "data": {
+    "team_id": "02I8LDHEA8000000VS5489B2VSVC88K8",
+    "season": "2627",
+    "kind": "squad",
+    "columns": [
+      "Spieler",
+      "Eins?tze",
+      "Einsatzminuten",
+      "Tore"
+    ],
+    "count": 51,
+    "players": [
+      {
+        "player_id": "02NACPSTLK000000VUM1DNQEVU784P9E",
+        "name": "Ceyhun Altuntas",
+        "appearances": 11,
+        "minutes": 955,
+        "goals": 3,
+        "cells": [
+          "11",
+          "955",
+          "3"
+        ]
+      },
+      {
+        "player_id": "00R9QL3IE4000000VV0AG85VVUJPKL05",
+        "name": "Alexander Hanna Abdelmasih",
+        "appearances": 11,
+        "minutes": 936,
+        "goals": 3,
+        "cells": [
+          "11",
+          "936",
+          "3"
+        ]
+      },
+      {
+        "player_id": "02NHGVH664000000VUM1DNOAVTLGTF3B",
+        "name": "Antonius Alpsoy",
+        "appearances": 11,
+        "minutes": 912,
+        "goals": 4,
+        "cells": [
+          "11",
+          "912",
+          "4"
+        ]
+      },
+      {
+        "player_id": "01BAMP6O2G000000VV0AG80NVUGB1CNU",
+        "name": "David Mahmudi",
+        "appearances": 11,
+        "minutes": 710,
+        "goals": 1,
+        "cells": [
+          "11",
+          "710",
+          "1"
+        ]
+      },
+      {
+        "player_id": "02IR7BHKCK000000VUM1DNPDVV9MMDVF",
+        "name": "Oemer Bilal",
+        "appearances": 10,
+        "minutes": 900,
+        "goals": 4,
+        "cells": [
+          "10",
+          "900",
+          "4"
+        ]
+      },
+      {
+        "player_id": "021OK7BV2K000000VS541L4KVSUA5SBL",
+        "name": "Romeo Raygan-Tafreshi",
+        "appearances": 10,
+        "minutes": 900,
+        "goals": 10,
+        "cells": [
+          "10",
+          "900",
+          "10"
+        ]
+      },
+      {
+        "player_id": "028UKKFNDG000000VS541L4HVU9SSM4K",
+        "name": "Berdan Aldudak",
+        "appearances": 10,
+        "minutes": 527,
+        "goals": 4,
+        "cells": [
+          "10",
+          "527",
+          "4"
+        ]
+      },
+      {
+        "player_id": "01DQHO68H4000000VV0AG811VSI8RPMC",
+        "name": "Leotrim Rexhepi",
+        "appearances": 9,
+        "minutes": 753,
+        "goals": 5,
+        "cells": [
+          "9",
+          "753",
+          "5"
+        ]
+      },
+      {
+        "player_id": "00R9R7FT0K000000VV0AG85VVUJPKL05",
+        "name": "Samet Bulut",
+        "appearances": 9,
+        "minutes": 750,
+        "goals": 0,
+        "cells": [
+          "9",
+          "750",
+          "0"
+        ]
+      },
+      {
+        "player_id": "019MU1GIDO000000VV0AG811VSLIEPJ6",
+        "name": "Selami Kaya",
+        "appearances": 9,
+        "minutes": 703,
+        "goals": 0,
+        "cells": [
+          "9",
+          "703",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02C0A6T8V8000000VUM1DNPLVV03HLSN",
+        "name": "Justin Walter",
+        "appearances": 7,
+        "minutes": 630,
+        "goals": 11,
+        "cells": [
+          "7",
+          "630",
+          "11"
+        ]
+      },
+      {
+        "player_id": "030UV04058000000VUM1D52QVSHVLRKE",
+        "name": "Serhat Yilmaz",
+        "appearances": 7,
+        "minutes": 630,
+        "goals": 0,
+        "cells": [
+          "7",
+          "630",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02HDEL6O5S000000VUM1DNPCVU4TVI6G",
+        "name": "Adem Kiziltoprak",
+        "appearances": 7,
+        "minutes": 540,
+        "goals": 0,
+        "cells": [
+          "7",
+          "540",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02MI6GJUP4000000VUM1DNPHVT4HLAPN",
+        "name": "Abdullah Nadeem Haroon",
+        "appearances": 6,
+        "minutes": 469,
+        "goals": 1,
+        "cells": [
+          "6",
+          "469",
+          "1"
+        ]
+      },
+      {
+        "player_id": "028746FE3C000000VS5489B5VUCDA5G6",
+        "name": "Maldini Shany Baky",
+        "appearances": 5,
+        "minutes": 293,
+        "goals": 0,
+        "cells": [
+          "5",
+          "293",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01PAO609I8000000VV0AG811VSDLOJP5",
+        "name": "Jörg Hofmann",
+        "appearances": 4,
+        "minutes": 360,
+        "goals": 0,
+        "cells": [
+          "4",
+          "360",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02CF17ANOS000000VUM1DNP3VUTQ42JA",
+        "name": "Tom Serba",
+        "appearances": 4,
+        "minutes": 315,
+        "goals": 0,
+        "cells": [
+          "4",
+          "315",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QLGH9O000000VV0AG85VVUJPKL05",
+        "name": "Leon Henrich",
+        "appearances": 3,
+        "minutes": 270,
+        "goals": 3,
+        "cells": [
+          "3",
+          "270",
+          "3"
+        ]
+      },
+      {
+        "player_id": "02EHO8OC5S000000VUM1DNPJVSFSG30H",
+        "name": "Emre Kaya",
+        "appearances": 3,
+        "minutes": 270,
+        "goals": 2,
+        "cells": [
+          "3",
+          "270",
+          "2"
+        ]
+      },
+      {
+        "player_id": "028MHV4DN8000000VS5489B6VTHQF40I",
+        "name": "Maximilian Stoll",
+        "appearances": 3,
+        "minutes": 225,
+        "goals": 0,
+        "cells": [
+          "3",
+          "225",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01BLM9I4A0000000VV0AG80NVTM79J9Q",
+        "name": "Marvin Krebast",
+        "appearances": 3,
+        "minutes": 133,
+        "goals": 0,
+        "cells": [
+          "3",
+          "133",
+          "0"
+        ]
+      },
+      {
+        "player_id": "028KOB4FLO000000VS541L4JVV6ER4CS",
+        "name": "Daniel Carl",
+        "appearances": 2,
+        "minutes": 162,
+        "goals": 2,
+        "cells": [
+          "2",
+          "162",
+          "2"
+        ]
+      },
+      {
+        "player_id": "02T8K861F0000000VUM1D51PVTBK7DHU",
+        "name": "Kerem Kaya",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 0,
+        "cells": [
+          "1",
+          "90",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02Q838SJN4000000VUM1D504VTERLB7C",
+        "name": "Kodjo Samson Olympio",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 4,
+        "cells": [
+          "1",
+          "90",
+          "4"
+        ]
+      },
+      {
+        "player_id": "00R9R5V0JS000000VV0AG85VVUJPKL05",
+        "name": "Matthias Pape",
+        "appearances": 1,
+        "minutes": 90,
+        "goals": 0,
+        "cells": [
+          "1",
+          "90",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01AG08QG94000000VV0AG811VVLO05GD",
+        "name": "Leon Burkert",
+        "appearances": 1,
+        "minutes": 63,
+        "goals": 0,
+        "cells": [
+          "1",
+          "63",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QKD3VC000000VV0AG85VVUJPKL05",
+        "name": "Ismayil Akdeniz",
+        "appearances": 1,
+        "minutes": 31,
+        "goals": 0,
+        "cells": [
+          "1",
+          "31",
+          "0"
+        ]
+      },
+      {
+        "player_id": "032F4IVQ2C000000VS5489C2VS0U6L6O",
+        "name": "Salih Karaca",
+        "appearances": 1,
+        "minutes": 28,
+        "goals": 0,
+        "cells": [
+          "1",
+          "28",
+          "0"
+        ]
+      },
+      {
+        "player_id": "013PAM7T20000000VV0AG80NVU8CIP00",
+        "name": "Onur Abdurrahman",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QQK9OC000000VV0AG85VVUJPKL05",
+        "name": "Nurhan Alpsoy",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "017Q34B2V8000000VV0AG811VVJU4E04",
+        "name": "",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QJ76RS000000VV0AG85VVUJPKL05",
+        "name": "Ahmet Atmaca",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QLBCFS000000VV0AG85VVUJPKL05",
+        "name": "Gabriel Birol",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "016NUC831S000000VV0AG80NVTDQAIRM",
+        "name": "Paul Fiedler",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00LNS5FE24000000VV0AG85VVVPI7ST7",
+        "name": "Markus Günther",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01T42EDO5O000000VS541L4KVU7U7RMM",
+        "name": "Martin Hosman",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01E7NTP9U0000000VV0AG80NVUFQGS5E",
+        "name": "Patrick Hosman",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QKTG40000000VV0AG85VVUJPKL05",
+        "name": "Salomon Joost",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02JD432C4G000000VUM1DNPKVUKO667D",
+        "name": "Fabian Kaiser",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QULMNG000000VV0AG85VVUJPKL05",
+        "name": "Dionissios Kaliambos",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02NBGJ9IBG000000VUM1DNOAVVCO5POU",
+        "name": "Deniz Lippert",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00UPLUQ6TC000000VV0AG811VUM8TEEV",
+        "name": "Kai Nico Marzell",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "010RB7E6JK000000VV0AG80NVVAUSR9K",
+        "name": "Nico Mohr",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01MNN30L54000000VV0AG811VVJ6OUP7",
+        "name": "Orilon Nezaj",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01KDBQHTSO000000VV0AG80NVSVDO7A1",
+        "name": "Yusuf Oezdogan",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9R4MRNC000000VV0AG85VVUJPKL05",
+        "name": "Nico Popp",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QGKVEC000000VV0AG85VVUJPKL05",
+        "name": "Alexander Rinn",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "02J17J8S3S000000VUM1DNOVVTKDCVHS",
+        "name": "Daven Spilka",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "01AHUN4VVG000000VV0AG811VVUO230N",
+        "name": "Tom Volin",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "00R9QTKCJS000000VV0AG85VVUJPKL05",
+        "name": "Markus Walden",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "player_id": "013HK10TI8000000VV0AG811VS2E8G0E",
+        "name": "Joshua Wiedemann",
+        "appearances": 0,
+        "minutes": 0,
+        "goals": 0,
+        "cells": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ]
+  }
+}

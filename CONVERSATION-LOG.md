@@ -60,7 +60,7 @@ This is a chronological handoff summary of the 47 stored user-facing conversatio
 - The new squad-stat fetcher preserves files for unpublished team pages, commits updates only after all published pages in a league fetch and parse successfully, and reports unresolved player-name glyphs without guessing names.
 - The default run processes all leagues and updates Excel. It resumes cached data unless refresh switches are used. Close Excel before a live run; use `-PlanOnly` for offline validation.
 - `requirements.txt` lists Python packages only. Install dependencies with `python -m pip install -r requirements.txt`; Python, PowerShell, and network access to FUSSBALL.DE are separate requirements.
-- The handoff package is `KL webscrapper.zip` in the parent `Crowlora-Data` folder. Extract it with its folder hierarchy intact.
+- The handoff package is the root-level `KL webscrapper.zip` in this project folder. Extract it with its folder hierarchy intact.
 
 ## Availability reporting and reconciliation
 
@@ -79,6 +79,16 @@ This is a chronological handoff summary of the 47 stored user-facing conversatio
 - Review each league’s `lineup-errors.json` and `match-details-errors.json` after live runs. The shared glyph map may need updating if FUSSBALL.DE changes its obfuscation fonts.
 - The tagged `RSV Büblingshausen III 2627.json` file was not part of the missing-team sheet work; it belongs to a different KLB team.
 
+## Optional Kinzenbach pipeline refresh
+
+- On 2026-12-16, the user asked for the pipeline to offer Kinzenbach as a special case with an explicit yes/no terminal answer, and asked for this log and the ZIP package to be updated. The user selected a full automatic KLB Gießen refresh rather than a roster-only update or a manually maintained fixture input.
+- After the selected Wetzlar pipeline work completes, `run-pipeline.ps1` now prompts for exactly `yes` or `no` (case-insensitive, with invalid input re-prompted). `-PlanOnly` remains offline and does not ask; `-SkipWorkbook` skips the Kinzenbach prompt.
+- The optional branch refreshes SG Kinzenbach II squad statistics, discovers the team's season fixtures from its FUSSBALL.DE match plan, keeps verified completed KLB Gießen Gr. 1 fixtures, fetches lineups and match events, then updates both `SG Kinzenbach II 2627.xlsx` and `SG Kinzenbach II 2627 - Deutsch.xlsx`.
+- The English and German team-sheet headers are preserved. The report tables, screening counts, and dashboard charts are regenerated from the refreshed team sheet; outfield candidates continue to include players at or above 0.50 goals/appearance. Refreshed same-match substitute-goal counts are labelled unverified because the crawler does not confirm that a listed substitute entered.
+- Added `Kinzenbach 2627\team_ids.json` and a squad JSON name cache seeded from the existing workbook. Fifty of the 51 cached player names were available; one ID remains blank and is not guessed. The separate Kinzenbach availability report is written to `pipeline-reports\kinzenbach-team-data-availability.csv`.
+- If the FUSSBALL.DE score font is unmapped, clean-sheet counts can use parsed match goal events. A read-only live fixture discovery found 11 verified completed KLB fixtures; no workbook refresh or full live pipeline run was performed.
+- Focused tests cover fixture filtering/deduplication, verified-result selection, German header retention, event-based clean-sheet calculation, and report/chart refresh in both workbook languages. The refreshed ZIP and final validation results are recorded after packaging below.
+
 ## Player-name omission incident and correction
 
 - On 2026-12-04, the user identified that several player sheets contained player IDs but blank names, despite names being available in the fetched matchday lineup data.
@@ -89,3 +99,9 @@ This is a chronological handoff summary of the 47 stored user-facing conversatio
 - On 2026-12-04, the user noted that KLC 2's `TSV Albshausen II` sheet was another omitted case: all 33 player-name cells were blank. Fifteen IDs matched named rows in the Excel workbooks; with the user's approval to use local lineup data as well, all 33 names were filled from the cached squad/lineup sources and verified in the workbook.
 - The KLC 2 dry-run exposed a separate FC Spartak Wetzlar II squad record with no name in the cached lineups (`032OH5F1UG000000VS5489C2VSKIU8BJ`). The user then clarified that missing names must not stop the pipeline: keep the player ID row, leave its `Name` cell blank, and list the unresolved ID in the availability report for later resolution. The updater, report schema, terminal summary, tests, and documentation were changed to follow this policy.
 - With the revised behavior, `.\run-pipeline.ps1 -PlanOnly` passes for KLB, KLC, and KLC 2 even with the unresolved FC Spartak name; it is retained as a blank cell and reported. All 15 unit tests pass. No live crawl or workbook refresh was run.
+
+## Kinzenbach pipeline integration validation and package
+
+- The final test run passed all 21 unit tests. The Python scripts and `run-pipeline.ps1` passed syntax checks, and the fixture discovery dry-run found 11 verified completed KLB Gießen fixtures without writing project data.
+- The refreshed `KL webscrapper.zip` includes the optional Kinzenbach pipeline scripts, tests, configuration/name cache, documentation, and both integrated English and German workbooks. It excludes `.git`, generated Python bytecode/cache directories, the archive itself, and the deleted standalone Kinzenbach scouting-report workbook.
+- No full live pipeline run or Kinzenbach workbook refresh was performed.

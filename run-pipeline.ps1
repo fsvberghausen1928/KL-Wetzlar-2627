@@ -18,8 +18,18 @@ $teamStatsScript = Join-Path $scriptsRoot "fetch-team-stats.py"
 $lineupScript = Join-Path $scriptsRoot "fetch-lineups.ps1"
 $detailsScript = Join-Path $scriptsRoot "fetch-match-details.py"
 $mergeScript = Join-Path $scriptsRoot "merge-and-update.py"
+$kinzenbachFixturesScript = Join-Path $scriptsRoot "fetch-kinzenbach-fixtures.py"
+$kinzenbachReportsScript = Join-Path $scriptsRoot "refresh-kinzenbach-reports.py"
 $glyphMap = Join-Path $workspaceRoot "glyph-map.json"
 $availabilityReport = Join-Path $workspaceRoot "pipeline-reports\team-data-availability.csv"
+$kinzenbachRoot = Join-Path $workspaceRoot "Kinzenbach 2627"
+$kinzenbachTeamId = "02I8LDHEA8000000VS5489B2VSVC88K8"
+$kinzenbachTeamName = "SG Kinzenbach II"
+$kinzenbachCompetition = "KLB Gießen Gr. 1"
+$kinzenbachSeason = "2627"
+$kinzenbachWorkbook = Join-Path $workspaceRoot "SG Kinzenbach II 2627.xlsx"
+$kinzenbachGermanWorkbook = Join-Path $workspaceRoot "SG Kinzenbach II 2627 - Deutsch.xlsx"
+$kinzenbachAvailabilityReport = Join-Path $workspaceRoot "pipeline-reports\kinzenbach-team-data-availability.csv"
 $pythonCommand = Get-Command python -ErrorAction Stop
 
 $leagues = @(
@@ -244,3 +254,163 @@ $availabilityRows |
         @{Name = "Reconcile"; Expression = { $_.reconciliation_status } },
         @{Name = "Warnings"; Expression = { $_.reconciliation_warning_count } } |
     Format-Table -AutoSize -Wrap
+
+if ($SkipWorkbook) {
+    Write-Host "`nKinzenbach update prompt skipped because -SkipWorkbook was specified."
+    return
+}
+
+$kinzenbachAnswer = ""
+while ($kinzenbachAnswer -notin @("yes", "no")) {
+    $kinzenbachAnswer = (Read-Host "Also update the Kinzenbach workbooks? (yes/no)").Trim().ToLowerInvariant()
+    if ($kinzenbachAnswer -notin @("yes", "no")) {
+        Write-Host "Please enter exactly yes or no." -ForegroundColor Yellow
+    }
+}
+
+if ($kinzenbachAnswer -eq "no") {
+    Write-Host "Kinzenbach workbook refresh skipped."
+    return
+}
+
+foreach ($requiredPath in @(
+    $kinzenbachFixturesScript,
+    $kinzenbachReportsScript,
+    $kinzenbachRoot,
+    (Join-Path $kinzenbachRoot "team_ids.json"),
+    (Join-Path $kinzenbachRoot "Teams"),
+    $kinzenbachWorkbook,
+    $kinzenbachGermanWorkbook,
+    $glyphMap
+)) {
+    if (-not (Test-Path -LiteralPath $requiredPath)) {
+        throw "Required Kinzenbach pipeline input is missing: $requiredPath"
+    }
+}
+
+Write-Host "`n=== Refreshing ${kinzenbachTeamName}: $kinzenbachCompetition ===" -ForegroundColor Cyan
+$kinzenbachReportArgs = @(
+    $reportScript,
+    "--report-file", $kinzenbachAvailabilityReport,
+    "--league", $kinzenbachCompetition, $kinzenbachRoot
+)
+& $pythonCommand.Source @kinzenbachReportArgs
+if ($LASTEXITCODE -ne 0) {
+    throw "Could not initialize Kinzenbach availability report: $kinzenbachAvailabilityReport"
+}
+
+$kinzenbachStatsArgs = @(
+    $teamStatsScript,
+    "--league-root", $kinzenbachRoot,
+    "--season", $kinzenbachSeason,
+    "--competition", $kinzenbachCompetition,
+    "--report-file", $kinzenbachAvailabilityReport
+)
+& $pythonCommand.Source @kinzenbachStatsArgs
+if ($LASTEXITCODE -ne 0) {
+    throw "Kinzenbach team-stat refresh failed; workbooks were not updated."
+}
+
+$kinzenbachFixtureArgs = @(
+    $kinzenbachFixturesScript,
+    "--league-root", $kinzenbachRoot,
+    "--team-id", $kinzenbachTeamId,
+    "--season", $kinzenbachSeason,
+    "--competition", "KLB Gießen Gr.1",
+    "--glyph-map", $glyphMap
+)
+& $pythonCommand.Source @kinzenbachFixtureArgs
+if ($LASTEXITCODE -ne 0) {
+    throw "Kinzenbach fixture discovery failed; workbooks were not updated."
+}
+
+$kinzenbachDataDir = Join-Path $kinzenbachRoot "lineup-results"
+$kinzenbachMatchIds = Join-Path $kinzenbachDataDir "matchids.txt"
+$kinzenbachMatches = Join-Path $kinzenbachDataDir "matches.json"
+$kinzenbachPlayers = Join-Path $kinzenbachDataDir "players.csv"
+$kinzenbachLineups = Join-Path $kinzenbachDataDir "lineups.json"
+$kinzenbachDetails = Join-Path $kinzenbachDataDir "all-match-details.json"
+foreach ($fixtureFile in @($kinzenbachMatches, $kinzenbachMatchIds)) {
+    if (-not (Test-Path -LiteralPath $fixtureFile -PathType Leaf)) {
+        throw "Kinzenbach fixture discovery did not create its expected input: $fixtureFile"
+    }
+}
+if ($SkipLineups) {
+    foreach ($cachedLineupFile in @($kinzenbachPlayers, $kinzenbachLineups)) {
+        if (-not (Test-Path -LiteralPath $cachedLineupFile -PathType Leaf)) {
+            throw "Cannot skip Kinzenbach lineup fetching because a cached file is missing: $cachedLineupFile"
+        }
+    }
+}
+else {
+    if ($RefreshLineups) {
+        & $lineupScript -LeagueRoot $kinzenbachRoot -GlyphMapFile $glyphMap
+    }
+    else {
+        & $lineupScript -LeagueRoot $kinzenbachRoot -GlyphMapFile $glyphMap -Resume
+    }
+}
+
+if ($SkipDetails) {
+    if (-not (Test-Path -LiteralPath $kinzenbachDetails -PathType Leaf)) {
+        throw "Cannot skip Kinzenbach match-detail fetching because the cached file is missing: $kinzenbachDetails"
+    }
+}
+else {
+    $kinzenbachDetailsArgs = @(
+        $detailsScript,
+        "--league-root", $kinzenbachRoot,
+        "--matches-file", $kinzenbachMatches,
+        "--competition", $kinzenbachCompetition,
+        "--glyph-map", $glyphMap
+    )
+    if (-not $RefreshDetails) {
+        $kinzenbachDetailsArgs += "--resume"
+    }
+    & $pythonCommand.Source @kinzenbachDetailsArgs
+    if ($LASTEXITCODE -ne 0) {
+        throw "Kinzenbach match-detail fetching failed; workbooks were not updated."
+    }
+}
+
+foreach ($workbook in @($kinzenbachWorkbook, $kinzenbachGermanWorkbook)) {
+    $validateKinzenbachArgs = @(
+        $mergeScript,
+        "--league-root", $kinzenbachRoot,
+        "--workbook", $workbook,
+        "--availability-report", $kinzenbachAvailabilityReport,
+        "--competition", $kinzenbachCompetition,
+        "--dry-run"
+    )
+    & $pythonCommand.Source @validateKinzenbachArgs
+    if ($LASTEXITCODE -ne 0) {
+        throw "Kinzenbach validation failed for $workbook; neither workbook was updated."
+    }
+}
+
+foreach ($workbook in @($kinzenbachWorkbook, $kinzenbachGermanWorkbook)) {
+    $updateKinzenbachArgs = @(
+        $mergeScript,
+        "--league-root", $kinzenbachRoot,
+        "--workbook", $workbook,
+        "--availability-report", $kinzenbachAvailabilityReport,
+        "--competition", $kinzenbachCompetition
+    )
+    & $pythonCommand.Source @updateKinzenbachArgs
+    if ($LASTEXITCODE -ne 0) {
+        throw "Kinzenbach workbook update failed for $workbook."
+    }
+}
+
+$kinzenbachScoutingArgs = @(
+    $kinzenbachReportsScript,
+    "--team-id", $kinzenbachTeamId,
+    "--workbook", $kinzenbachWorkbook,
+    "--workbook", $kinzenbachGermanWorkbook
+)
+& $pythonCommand.Source @kinzenbachScoutingArgs
+if ($LASTEXITCODE -ne 0) {
+    throw "Kinzenbach scouting sheets could not be refreshed."
+}
+Write-Host "Kinzenbach English and German workbooks refreshed." -ForegroundColor Green
+Write-Host "Kinzenbach data availability report: $kinzenbachAvailabilityReport" -ForegroundColor Green

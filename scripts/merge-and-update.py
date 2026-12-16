@@ -24,6 +24,22 @@ HEADERS = [
     "Cleansheet",
     "Captain",
 ]
+GERMAN_HEADERS = {
+    "Player ID": "Spieler-ID",
+    "Name": "Name",
+    "Appearances": "Einsätze",
+    "Starter": "Startelfeinsätze",
+    "substitute": "Ersatzbank-Nennungen",
+    "Minutes": "Minuten",
+    "Goals": "Tore",
+    "Torwart": "Torwart-Einsätze",
+    "Unused Torwart": "Ungenutzte Torwart-Nennungen",
+    "Cleansheet": "Zu-Null-Spiele",
+    "Captain": "Kapitän",
+}
+HEADER_ALIASES = {
+    value.casefold(): key for key, value in GERMAN_HEADERS.items()
+}
 METRIC_KEYS = {
     "Starter": "starter",
     "substitute": "substitute",
@@ -84,6 +100,13 @@ def score_value(value):
     if isinstance(value, str) and value.strip().isdigit():
         return int(value.strip())
     return None
+
+
+def canonical_header(value):
+    label = str(value or "").strip()
+    if label in HEADERS:
+        return label
+    return HEADER_ALIASES.get(label.casefold())
 
 
 def is_played(data):
@@ -194,6 +217,18 @@ def build_player_metrics(merged):
 
         home_score = score_value(data.get("home_score"))
         away_score = score_value(data.get("away_score"))
+        if home_score is None or away_score is None:
+            events = data.get("events") or []
+            if all(event.get("type") != "unknown" for event in events):
+                event_scores = {"home": 0, "away": 0}
+                for event in events:
+                    side = str(event.get("side") or "").casefold()
+                    if event.get("type") == "goal" and side in event_scores:
+                        event_scores[side] += 1
+                if home_score is None:
+                    home_score = event_scores["home"]
+                if away_score is None:
+                    away_score = event_scores["away"]
         lineups = data.get("lineups") or {}
         starters = lineups.get("starters") or []
         substitutes = lineups.get("substitutes") or []
@@ -413,9 +448,10 @@ def run_reconciliation(stats_by_team, merged, report_path, competition):
 
 def read_existing_players(worksheet, header_row):
     headers = {
-        str(worksheet.cell(header_row, column).value).strip(): column
+        canonical_header(worksheet.cell(header_row, column).value): column
         for column in range(1, worksheet.max_column + 1)
         if worksheet.cell(header_row, column).value is not None
+        and canonical_header(worksheet.cell(header_row, column).value)
     }
     players = {}
     order = []
@@ -507,8 +543,16 @@ def update_workbook(
         unresolved_names_by_team[team_id] = missing_names
 
         if not dry_run:
+            localized_headers = {
+                canonical_header(worksheet.cell(header_row, column).value):
+                worksheet.cell(header_row, column).value
+                for column in range(1, worksheet.max_column + 1)
+                if canonical_header(worksheet.cell(header_row, column).value)
+            }
             for column, header in enumerate(HEADERS, start=1):
-                worksheet.cell(header_row, column).value = header
+                worksheet.cell(header_row, column).value = localized_headers.get(
+                    header, header
+                )
             last_row = max(worksheet.max_row, header_row + len(order))
             for row_number in range(header_row + 1, last_row + 1):
                 values = roster.get(order[row_number - header_row - 1], {}) if row_number <= header_row + len(order) else {}
@@ -562,9 +606,10 @@ def validate_inputs(league_root, workbook_path):
             raise ValueError(f"Duplicate team ID in workbook {workbook_path}: {team_id}")
         team_ids.add(team_id)
         headers = {
-            str(worksheet.cell(5, column).value).strip()
+            canonical_header(worksheet.cell(5, column).value)
             for column in range(1, worksheet.max_column + 1)
             if worksheet.cell(5, column).value is not None
+            and canonical_header(worksheet.cell(5, column).value)
         }
         missing_headers = required_headers - headers
         if missing_headers:

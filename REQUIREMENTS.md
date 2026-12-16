@@ -26,6 +26,9 @@ Distribute the whole `KL Wetzlar 2627` folder, keeping its names and structure i
 - Each league's `Teams\` folder with its per-team squad JSON files
 - `scripts\fetch-team-stats.py`, which refreshes those squad files before the existing crawl stages
 - `scripts\team_data_report.py`, which initializes the generated availability report
+- Optional Kinzenbach inputs: `Kinzenbach 2627\team_ids.json` and the seeded `Kinzenbach 2627\Teams\SG Kinzenbach II.json` name cache
+- Optional Kinzenbach workbooks: `SG Kinzenbach II 2627.xlsx` and `SG Kinzenbach II 2627 - Deutsch.xlsx`
+- `scripts\fetch-kinzenbach-fixtures.py` and `scripts\refresh-kinzenbach-reports.py` for the opt-in KLB Gießen branch
 - Root-level `glyph-map.json`, shared by the fetchers for obfuscated text
 
 A normal pipeline run creates `pipeline-reports\team-data-availability.csv` for the selected leagues. It is an output and does not need to exist before running.
@@ -43,11 +46,13 @@ If using `-SkipLineups`, the cached `lineups.json` and `players.csv` must also e
   ```
 
   This checks inputs without network requests or file changes. Then test one league, for example `.\run-pipeline.ps1 -League KLB`, before running all leagues.
+- After a normal Wetzlar run, the runner asks whether to refresh Kinzenbach. Enter exactly `yes` or `no`; answering `yes` fetches the latest squad, discovers verified completed KLB Gießen fixtures, refreshes the match data, and updates both Kinzenbach workbooks. `-PlanOnly` does not ask or run this network-dependent branch. `-SkipWorkbook` also skips the prompt.
 - The default is resume mode and reuses unchanged cached data. `-RefreshLineups` and `-RefreshDetails` force those stages to fetch again and will take longer.
 - Review `lineup-errors.json` and `match-details-errors.json` under each league's `lineup-results\` folder. Unknown glyph mappings can remain unresolved and are reported by the match-detail fetcher.
 - The pipeline refreshes published per-team squad JSON files before fetching lineups and match details. Unpublished pages are skipped with a warning and their existing files are preserved; other fetch or parse failures leave that league's squad files unchanged and stop later stages.
 - Review the terminal's per-team summary table or `pipeline-reports\team-data-availability.csv` after a normal run for page status and reconciliation warnings. Reconciliation warnings are diagnostic; unpublished teams are not evaluated as zero-stat teams. `-PlanOnly` remains read-only and does not produce this report.
 - The pipeline does not refresh fixture schedules. Update those inputs separately when required.
+- The Wetzlar fixture schedules are local inputs and remain manually maintained. Kinzenbach is the exception: when selected, its completed KLB Gießen fixtures are discovered from the official team match plan.
 - The workbooks contain player and team performance data. Share the package only with people authorized to receive that data.
 
 ## Making a portable package
